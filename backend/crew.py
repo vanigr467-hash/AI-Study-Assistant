@@ -1,3 +1,4 @@
+import backend
 import time
 from typing import Dict, Any, List, Optional, Callable
 from crewai import Crew, Process
@@ -8,7 +9,7 @@ from backend.llm import get_llm
 from backend.database import add_log
 from backend.agents.research_agent import create_research_agent
 from backend.agents.analysis_agent import create_analysis_agent
-from backend.agents/review_agent import create_review_agent
+from backend.agents.review_agent import create_review_agent
 from backend.tasks import (
     create_research_task,
     create_analysis_task,

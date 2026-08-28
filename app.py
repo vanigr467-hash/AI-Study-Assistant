@@ -4,6 +4,8 @@ import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
+import backend
+
 # Load environment variables
 load_dotenv()
 
